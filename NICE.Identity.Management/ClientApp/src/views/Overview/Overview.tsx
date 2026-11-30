@@ -14,6 +14,7 @@ export const Overview = (): React.ReactElement => {
 			<Hero
 				title="Administration"
 				intro="Manage NICE digital services, users and organisations."
+				isDark
 			/>
 
 			{!error ? (
