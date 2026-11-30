@@ -6,15 +6,12 @@ import { Button } from "@nice-digital/nds-button";
 import { Hero } from "@nice-digital/nds-hero";
 import { Panel } from "@nice-digital/nds-panel";
 
-import styles from "./Overview.module.scss";
-
 export const Overview = (): React.ReactElement => {
 	const [error] = useState(false);
 
 	return (
 		<>
 			<Hero
-				className={styles.hero}
 				title="Administration"
 				intro="Manage NICE digital services, users and organisations."
 				isDark
