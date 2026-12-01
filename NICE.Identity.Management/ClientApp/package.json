@@ -5,8 +5,8 @@
 	"dependencies": {
 		"@babel/preset-flow": "^7.10.4",
 		"@babel/register": "^7.10.4",
-		"@nice-digital/design-system": "^4.0.0",
-		"@nice-digital/global-nav": "7.1.1204",
+		"@nice-digital/design-system": "5.6.2",
+		"@nice-digital/global-nav": "7.1.1206",
 		"concurrently": "^6.2.0",
 		"express": "^4.17.1",
 		"ignore-styles": "^5.0.1",
