@@ -65,7 +65,7 @@
           "value": "${backend_env_environment_healthcheckauthenticatedendpoints}"
         },
         {
-          "name": "Environment__HealthCheckAuthenticatedAPIKey",
+          "name": "AppSettings__Environment__HealthCheckAuthenticatedAPIKey",
           "value": "${backend_env_environment_healthcheckauthenticatedapikey}"
         },
         {
