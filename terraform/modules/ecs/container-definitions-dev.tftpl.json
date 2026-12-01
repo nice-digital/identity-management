@@ -53,15 +53,15 @@
           "value": "${backend_env_environment_name}"
         },
         {
-          "name": "Environment__HealthCheckPublicAPIEndpoint",
+          "name": "AppSettings__Environment__HealthCheckPublicAPIEndpoint",
           "value": "${backend_env_environment_healthcheckpublicapiendpoint}"
         },
         {
-          "name": "Environment__HealthCheckAuthenticatedEndpoints",
+          "name": "AppSettings__Environment__HealthCheckAuthenticatedEndpoints",
           "value": "${backend_env_environment_healthcheckauthenticatedendpoints}"
         },
         {
-          "name": "Environment__HealthCheckAuthenticatedAPIKey",
+          "name": "AppSettings__Environment__HealthCheckAuthenticatedAPIKey",
           "value": "${backend_env_environment_healthcheckauthenticatedapikey}"
         },
         {
