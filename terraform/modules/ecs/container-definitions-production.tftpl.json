@@ -133,7 +133,7 @@
         }
       },
       "healthCheck" : {
-        "command"  : ["CMD-SHELL", "wget --spider -q http://0.0.0.0:80//healthcheck-public || exit 1"],
+        "command"  : ["CMD-SHELL", "wget --spider -q http://0.0.0.0:80/healthcheckapi-public || exit 1"],
         "interval" : 120,
         "timeout"  : 60,
         "retries"  : 3
