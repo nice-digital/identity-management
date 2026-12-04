@@ -100,9 +100,6 @@ namespace NICE.Identity.Management
                     ForwardedHeaders.XForwardedFor |
                     ForwardedHeaders.XForwardedProto |
                     ForwardedHeaders.XForwardedHost;
-
-                options.KnownNetworks.Clear();
-                options.KnownProxies.Clear();
             });
 
             services.AddOptions();
@@ -171,7 +168,6 @@ namespace NICE.Identity.Management
 
                     forwardContext.UpstreamRequest.Headers.Authorization =
                         new AuthenticationHeaderValue("Bearer", accessToken);
-                    startupLogger.LogDebug($"Proxy Authorization: {forwardContext.UpstreamRequest.Headers.Authorization}");
                 }
 
                 try
