@@ -4,6 +4,7 @@ resource "aws_lb" "identity_lb" {
   load_balancer_type = "application"
   subnets            = var.networking_config.load_balancer_subnets
   security_groups    = var.networking_config.load_balancer_security_groups
+  preserve_host_header = true
 }
 
 resource "aws_lb_target_group" "identity_tg" {
