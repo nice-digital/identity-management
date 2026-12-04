@@ -61,7 +61,7 @@
           "value": "${backend_env_environment_healthcheckpublicapiendpoint}"
         },
         {
-          "name": "AppSettings__Environment__HealthCheckAuthenticatedEndpoints",
+          "name": "AppSettings__Environment__HealthCheckAuthenticatedEndpoints__0",
           "value": "${backend_env_environment_healthcheckauthenticatedendpoints}"
         },
         {
